@@ -1,0 +1,210 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RAKSHA Product Details</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .order-section {
+      max-width: 760px;
+      margin: 55px auto;
+      padding: 32px;
+      background: #0a1728;
+      border: 1px solid rgba(65,160,255,.25);
+      border-radius: 18px;
+    }
+
+    .order-section h2 {
+      margin-bottom: 10px;
+    }
+
+    .order-section > p {
+      color: #aabbd0;
+      margin-bottom: 25px;
+    }
+
+    .order-form {
+      display: grid;
+      gap: 16px;
+    }
+
+    .order-form label {
+      display: grid;
+      gap: 8px;
+      color: #dceaff;
+    }
+
+    .order-form input,
+    .order-form textarea {
+      width: 100%;
+      padding: 14px;
+      color: white;
+      background: #07111f;
+      border: 1px solid #29425e;
+      border-radius: 9px;
+      font: inherit;
+    }
+
+    .order-form textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .order-form button {
+      padding: 15px;
+      border: 0;
+      border-radius: 9px;
+      background: #168cff;
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .order-form button:hover {
+      background: #0874dc;
+    }
+
+    .order-success {
+      display: none;
+      margin-top: 20px;
+      padding: 18px;
+      border: 1px solid #1dba79;
+      border-radius: 10px;
+      color: #8df0bd;
+      background: #09251e;
+      line-height: 1.6;
+    }
+
+    .demo-note {
+      font-size: 12px;
+      color: #8297b0;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">
+    <b>R</b>
+    <span>RAKSHA<small>SMART HELMET</small></span>
+  </a>
+
+  <nav>
+    <a href="new-models.html">Overview</a>
+    <a href="new-models.html#models">All models</a>
+  </nav>
+
+  <div class="nav-user">
+    <span id="userLabel"></span>
+    <button id="logoutBtn" class="nav-btn">Logout</button>
+  </div>
+</header>
+
+<main class="detail-main">
+
+  <a class="back-link" href="new-models.html#models">
+    ← BACK TO ALL MODELS
+  </a>
+
+  <section id="productDetail" class="product-detail"></section>
+
+  <!-- DEMO ORDER SECTION -->
+  <section class="order-section" id="order">
+    <div class="eyebrow">RAKSHA · SECURE YOUR RIDE</div>
+    <h2>Place Your <em>Order.</em></h2>
+    <p>Fill in your delivery details to place a demo order.</p>
+
+    <form class="order-form" id="rakshaOrderForm">
+
+      <label>
+        Full Name
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Enter your full name"
+          required
+        >
+      </label>
+
+      <label>
+        Mobile Number
+        <input
+          type="tel"
+          id="customerMobile"
+          placeholder="Enter 10-digit mobile number"
+          pattern="[6-9][0-9]{9}"
+          maxlength="10"
+          required
+        >
+      </label>
+
+      <label>
+        Delivery Address
+        <textarea
+          id="customerAddress"
+          placeholder="Enter your complete delivery address"
+          required
+        ></textarea>
+      </label>
+
+      <button type="submit">PLACE DEMO ORDER →</button>
+
+    </form>
+
+    <div class="order-success" id="orderSuccess" role="status">
+      <strong>✓ Demo Order Placed Successfully!</strong>
+      <br>
+      Thank you for choosing RAKSHA Smart Helmet.
+      <br>
+      This is a demo confirmation. No real order or payment has been processed.
+    </div>
+
+    <p class="demo-note">
+      Demo only · No payment will be collected · No real order is sent.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <a class="brand" href="index.html">
+    <b>R</b>
+    <span>RAKSHA<small>SMART HELMET</small></span>
+  </a>
+
+  <span>Ride Smart. Ride Safe.</span>
+  <small>Concept website · 2026</small>
+</footer>
+
+<script src="app.js"></script>
+
+<script>
+  document.getElementById("rakshaOrderForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const mobile = document.getElementById("customerMobile").value.trim();
+
+    if (!/^[6-9][0-9]{9}$/.test(mobile)) {
+      alert("Please enter a valid 10-digit mobile number.");
+      return;
+    }
+
+    document.getElementById("orderSuccess").style.display = "block";
+    this.querySelector("button[type='submit']").disabled = true;
+    this.querySelector("button[type='submit']").textContent = "DEMO ORDER PLACED ✓";
+
+    document.getElementById("orderSuccess").scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  });
+</script>
+
+</body>
+</html>

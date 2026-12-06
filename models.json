@@ -1,0 +1,108 @@
+[
+  {
+    "id": "essential",
+    "name": "RAKSHA Essential",
+    "price": "₹5,999",
+    "tag": "SMART RIDING, MADE SIMPLE",
+    "img": "helmet-essential.png",
+    "desc": "The entry RAKSHA model for riders looking to step into connected helmet technology.",
+    "features": [
+      "Protective helmet structure concept",
+      "Bluetooth connectivity concept",
+      "GPS location support concept",
+      "Core RAKSHA smart-helmet experience"
+    ],
+    "spec": "The pitch deck lists RAKSHA Essential at ₹5,999. Detailed hardware configuration for this variant is not separately itemised in the supplied presentation."
+  },
+  {
+    "id": "smart",
+    "name": "RAKSHA Smart",
+    "price": "₹8,999",
+    "tag": "CONNECTED RIDING",
+    "img": "helmet-hud.png",
+    "desc": "A connected riding concept combining on-helmet information with smartphone connectivity.",
+    "features": [
+      "HUD speed and navigation display concept",
+      "GPS location support",
+      "Bluetooth, speakers and microphone",
+      "Camera and video recording concept"
+    ],
+    "spec": "The pitch deck lists RAKSHA Smart at ₹8,999. Feature availability and final configuration require engineering validation."
+  },
+  {
+    "id": "pro",
+    "name": "RAKSHA Pro",
+    "price": "₹12,999",
+    "tag": "THE PREMIUM EXPERIENCE",
+    "img": "helmet-pro.png",
+    "desc": "The premium RAKSHA concept bringing the presentation’s smart safety and riding features together.",
+    "features": [
+      "HUD speed and navigation display concept",
+      "Night-vision and video-recording concept",
+      "IMU-based accident detection concept",
+      "Emergency calling and GPS location sharing concept",
+      "Bluetooth voice connectivity"
+    ],
+    "spec": "The pitch deck lists RAKSHA Pro at ₹12,999. Final specifications, certifications and feature availability must be validated before sale."
+  },
+  {
+    "id": "storm",
+    "name": "RAKSHA Storm",
+    "price": "Concept model",
+    "tag": "CITY PERFORMANCE SERIES",
+    "img": "helmet-side.png",
+    "desc": "A RAKSHA concept for everyday city riders who want a confident, connected ride.",
+    "features": [
+      "Urban-focused styling concept",
+      "Bluetooth audio and voice control concept",
+      "GPS-enabled location support concept",
+      "Optional camera integration concept"
+    ],
+    "spec": "Concept-series description created for this website. Not a confirmed product specification or announced retail model."
+  },
+  {
+    "id": "velocity",
+    "name": "RAKSHA Velocity",
+    "price": "Concept model",
+    "tag": "TOURING SERIES",
+    "img": "rider-mountain.png",
+    "desc": "A long-distance touring concept designed around clear riding information and connected journeys.",
+    "features": [
+      "Touring-oriented design concept",
+      "HUD navigation concept",
+      "GPS route support concept",
+      "Bluetooth communication concept"
+    ],
+    "spec": "Concept-series description created for this website. Not a confirmed product specification or announced retail model."
+  },
+  {
+    "id": "shadow",
+    "name": "RAKSHA Shadow",
+    "price": "Concept model",
+    "tag": "NIGHT RIDE SERIES",
+    "img": "helmet-front.png",
+    "desc": "A night-riding concept inspired by the RAKSHA presentation’s visibility and recording themes.",
+    "features": [
+      "Low-light riding concept",
+      "Night-vision feature concept",
+      "Front/rear recording concept",
+      "Emergency alert workflow concept"
+    ],
+    "spec": "Concept-series description created for this website. Not a confirmed product specification or announced retail model."
+  },
+  {
+    "id": "xtreme",
+    "name": "RAKSHA Xtreme",
+    "price": "Concept model",
+    "tag": "ADVENTURE SERIES",
+    "img": "rider-group.png",
+    "desc": "An adventure-focused RAKSHA concept for riders exploring beyond the city.",
+    "features": [
+      "Adventure-oriented styling concept",
+      "GPS location support concept",
+      "Bluetooth rider communication concept",
+      "Impact detection and emergency alert concept"
+    ],
+    "spec": "Concept-series description created for this website. Not a confirmed product specification or announced retail model."
+  }
+]

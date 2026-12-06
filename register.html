@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register | RAKSHA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+<a class="back" href="index.html">← BACK TO HOME</a>
+
+<main class="auth-wrap">
+  <section class="auth-card">
+    <a class="brand" href="index.html">
+      <b>R</b>
+      <span>RAKSHA<small>SMART HELMET</small></span>
+    </a>
+
+    <div class="eyebrow">JOIN THE RAKSHA COMMUNITY</div>
+    <h1>Create your account.</h1>
+    <p>Be part of a smarter riding experience.</p>
+
+    <form id="registerForm">
+      <label>Full name</label>
+      <input id="regName" type="text" placeholder="Your name" required>
+
+      <label>Email address</label>
+      <input id="regEmail" type="email" placeholder="you@example.com" required>
+
+      <label>Create password</label>
+      <input id="regPassword" type="password" minlength="6" placeholder="At least 6 characters" required>
+
+      <button class="primary-btn" type="submit">CREATE ACCOUNT →</button>
+      <div class="form-message" id="formMessage"></div>
+    </form>
+
+    <div class="switch">
+      Already registered? <a href="login.html">Login</a>
+    </div>
+  </section>
+
+  <section class="auth-scene">
+    <img src="bike-night.png" alt="Night riding scene">
+    <div class="scene-overlay"></div>
+
+    <div class="scene-copy">
+      <small>RIDE INTO THE FUTURE</small>
+      <h2>Eyes on the road.<br><em>Connected to more.</em></h2>
+      <p>Smart riding. Thoughtful technology. A smarter journey.</p>
+    </div>
+
+    <img class="scene-helmet" src="helmet-pro.png" alt="RAKSHA smart helmet">
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
